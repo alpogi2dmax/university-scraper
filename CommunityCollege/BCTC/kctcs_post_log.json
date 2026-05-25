@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://catalog.kctcs.edu/course-search/api/?page=fose&route=load-filter-data",
+    "req_data": "%7B%22srcdb%22%3A%222025%22%7D",
+    "status": 200,
+    "ct": "application/json",
+    "preview": "{}"
+  },
+  {
+    "url": "https://catalog.kctcs.edu/course-search/api/?page=fose&route=search&subject=ACC",
+    "req_data": "%7B%22other%22%3A%7B%22srcdb%22%3A%22%22%7D%2C%22criteria%22%3A%5B%7B%22field%22%3A%22subject%22%2C%22value%22%3A%22ACC%22%7D%5D%7D",
+    "status": 200,
+    "ct": "application/json",
+    "preview": "{\"srcdb\":\"2025\",\"count\":2,\"results\":[{\"key\":\"302\",\"code\":\"ACC 201\",\"title\":\"Financial Accounting\",\"srcdb\":\"2025\"},{\"key\":\"1\",\"code\":\"ACC 202\",\"title\":\"Managerial Accounting\",\"srcdb\":\"2025\"}]}"
+  }
+]

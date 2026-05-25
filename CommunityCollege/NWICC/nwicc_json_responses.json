@@ -1,0 +1,4 @@
+{
+  "https://myselfservice.nwicc.edu/Student/Courses/GetCatalogAdvancedSearch": "{'Subjects': [{'Code': 'ACC', 'Description': 'Accounting', 'ShowInCourseSearch': True}, {'Code': 'ADM', 'Description': 'Administration', 'ShowInCourseSearch': True}, {'Code': 'AGH', 'Description': 'Agriculture', 'ShowInCourseSearch': True}, {'Code': 'AGA', 'Description': 'Agriculture - Agronomy', 'S",
+  "https://myselfservice.nwicc.edu/Student/Courses/PostSearchCriteria": "{'Courses': [{'MatchingSectionIds': ['92402', '93857', '93087', '94029'], 'Id': '2201', 'SubjectCode': 'ACC', 'Number': '111', 'MinimumCredits': 3.0, 'MaximumCredits': None, 'VariableCreditIncrement': None, 'Ceus': None, 'Title': 'Intro to Accounting', 'Description': 'This course is designed to teac"
+}

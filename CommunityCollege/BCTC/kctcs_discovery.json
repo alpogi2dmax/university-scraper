@@ -1,0 +1,1061 @@
+{
+  "subjects": [
+    {
+      "code": "A&S",
+      "name": "Arts & Sciences"
+    },
+    {
+      "code": "A-S",
+      "name": "Drawing"
+    },
+    {
+      "code": "ACC",
+      "name": "Accounting"
+    },
+    {
+      "code": "ACH",
+      "name": "Architectural Technology"
+    },
+    {
+      "code": "ACR",
+      "name": "Air Conditioning and Refrigeration"
+    },
+    {
+      "code": "ACT",
+      "name": "Accounting"
+    },
+    {
+      "code": "ADX",
+      "name": "Automotive Technology"
+    },
+    {
+      "code": "AEG",
+      "name": "Additive Engineering Technology"
+    },
+    {
+      "code": "AER",
+      "name": "Aeronautics"
+    },
+    {
+      "code": "AET",
+      "name": "Applied Engineering Technology"
+    },
+    {
+      "code": "AFS",
+      "name": "Air Force Studies"
+    },
+    {
+      "code": "AGR",
+      "name": "Agriculture"
+    },
+    {
+      "code": "AH",
+      "name": "Art History"
+    },
+    {
+      "code": "AHS",
+      "name": "Allied Health"
+    },
+    {
+      "code": "AIS",
+      "name": "AIS"
+    },
+    {
+      "code": "AIT",
+      "name": "Automation and Industrial Technology"
+    },
+    {
+      "code": "AMS",
+      "name": "American Military Studies"
+    },
+    {
+      "code": "AMT",
+      "name": "Aviation Maintenance Technology"
+    },
+    {
+      "code": "ANA",
+      "name": "Anatomy and Neurobiology"
+    },
+    {
+      "code": "ANT",
+      "name": "Anthropology"
+    },
+    {
+      "code": "APS",
+      "name": "Apprenticeship Studies"
+    },
+    {
+      "code": "APT",
+      "name": "Applied Process Technology"
+    },
+    {
+      "code": "ARC",
+      "name": "Architecture/Construction"
+    },
+    {
+      "code": "ARI",
+      "name": "Academic Related Instruction"
+    },
+    {
+      "code": "ART",
+      "name": "Art"
+    },
+    {
+      "code": "ASL",
+      "name": "American Sign Language"
+    },
+    {
+      "code": "AST",
+      "name": "Astronomy"
+    },
+    {
+      "code": "ATE",
+      "name": "Aviation/Airway Management"
+    },
+    {
+      "code": "AUT",
+      "name": "Automotive Technology"
+    },
+    {
+      "code": "BAS",
+      "name": "Business Administration Systems"
+    },
+    {
+      "code": "BBT",
+      "name": "Broadband Technology"
+    },
+    {
+      "code": "BET",
+      "name": "Business Education Technology"
+    },
+    {
+      "code": "BEX",
+      "name": "Basic Electricity"
+    },
+    {
+      "code": "BIO",
+      "name": "Biological Sciences"
+    },
+    {
+      "code": "BIT",
+      "name": "Business and Industry Topics"
+    },
+    {
+      "code": "BRX",
+      "name": "Blueprint Reading"
+    },
+    {
+      "code": "BSE",
+      "name": "Building Science Engineering"
+    },
+    {
+      "code": "BTN",
+      "name": "Biotechnology Laboratory Technician"
+    },
+    {
+      "code": "BTS",
+      "name": "Biomedical Technology Systems"
+    },
+    {
+      "code": "BUS",
+      "name": "Business"
+    },
+    {
+      "code": "CAD",
+      "name": "Computer-Aided Design"
+    },
+    {
+      "code": "CAR",
+      "name": "Construction/Carpentry"
+    },
+    {
+      "code": "CDH",
+      "name": "Community Dental Health"
+    },
+    {
+      "code": "CET",
+      "name": "Civil Engineering Technology"
+    },
+    {
+      "code": "CHE",
+      "name": "Chemistry"
+    },
+    {
+      "code": "CHI",
+      "name": "Chinese"
+    },
+    {
+      "code": "CHW",
+      "name": "Community Health Worker"
+    },
+    {
+      "code": "CIT",
+      "name": "Computer Information Technology"
+    },
+    {
+      "code": "CLT",
+      "name": "Clinical Laboratory Technician"
+    },
+    {
+      "code": "CMM",
+      "name": "Computerized Manufacturing & Machining"
+    },
+    {
+      "code": "COE",
+      "name": "Cooperative Education"
+    },
+    {
+      "code": "COED",
+      "name": "Cooperative Education"
+    },
+    {
+      "code": "COM",
+      "name": "Communications"
+    },
+    {
+      "code": "COS",
+      "name": "Cosmetology"
+    },
+    {
+      "code": "CPR",
+      "name": "Cardiopulmonary Resuscitation"
+    },
+    {
+      "code": "CRA",
+      "name": "Building Controls Technician"
+    },
+    {
+      "code": "CRJ",
+      "name": "Criminal Justice"
+    },
+    {
+      "code": "CRT",
+      "name": "Auto Body/Collision Repair Tec"
+    },
+    {
+      "code": "CS",
+      "name": "Computer Science"
+    },
+    {
+      "code": "CUL",
+      "name": "Culinary Arts"
+    },
+    {
+      "code": "CYS",
+      "name": "Cybersecurity"
+    },
+    {
+      "code": "DAH",
+      "name": "Dental Hygiene"
+    },
+    {
+      "code": "DAS",
+      "name": "Dental Assisting"
+    },
+    {
+      "code": "DGD",
+      "name": "Digital Game and Simulation Design"
+    },
+    {
+      "code": "DHG",
+      "name": "Dental Hygiene"
+    },
+    {
+      "code": "DHP",
+      "name": "Dental Hygiene"
+    },
+    {
+      "code": "DIT",
+      "name": "Diesel Technology"
+    },
+    {
+      "code": "DLC",
+      "name": "Digital Literacy"
+    },
+    {
+      "code": "DMI",
+      "name": "Radiologic Technology"
+    },
+    {
+      "code": "DMS",
+      "name": "Diagnostic Medical Sonographer"
+    },
+    {
+      "code": "DPT",
+      "name": "3D Printing"
+    },
+    {
+      "code": "DRE",
+      "name": "Developmental"
+    },
+    {
+      "code": "ECO",
+      "name": "Economics"
+    },
+    {
+      "code": "ED",
+      "name": "Education"
+    },
+    {
+      "code": "EDM",
+      "name": "Education"
+    },
+    {
+      "code": "EDP",
+      "name": "Educational and Counseling Psychology"
+    },
+    {
+      "code": "EDU",
+      "name": "Education"
+    },
+    {
+      "code": "EE",
+      "name": "Electrical Engineering"
+    },
+    {
+      "code": "EES",
+      "name": "Electronics"
+    },
+    {
+      "code": "EET",
+      "name": "Electrical Technology"
+    },
+    {
+      "code": "EETS",
+      "name": "Electronics Technology"
+    },
+    {
+      "code": "EFM",
+      "name": "Economics"
+    },
+    {
+      "code": "EGR",
+      "name": "Engineering"
+    },
+    {
+      "code": "EGY",
+      "name": "Energy Technologies"
+    },
+    {
+      "code": "ELT",
+      "name": "Engineering & Electronics Technology"
+    },
+    {
+      "code": "EM",
+      "name": "Engineering Mechanics"
+    },
+    {
+      "code": "EMS",
+      "name": "Paramedic/Allied Health"
+    },
+    {
+      "code": "ENC",
+      "name": "English Composition"
+    },
+    {
+      "code": "ENG",
+      "name": "English"
+    },
+    {
+      "code": "ENGT",
+      "name": "Engineering Technology"
+    },
+    {
+      "code": "EQM",
+      "name": "Equine Management"
+    },
+    {
+      "code": "EQS",
+      "name": "Equine Studies"
+    },
+    {
+      "code": "ESL",
+      "name": "English as a Second Language"
+    },
+    {
+      "code": "ESP",
+      "name": "Energy Systems"
+    },
+    {
+      "code": "EST",
+      "name": "Environmental Science Technology"
+    },
+    {
+      "code": "ETE",
+      "name": "Engineering Technology"
+    },
+    {
+      "code": "ETT",
+      "name": "ETT"
+    },
+    {
+      "code": "EX",
+      "name": "Experiential Education"
+    },
+    {
+      "code": "FAM",
+      "name": "Family Studies"
+    },
+    {
+      "code": "FCC",
+      "name": "FCC"
+    },
+    {
+      "code": "FHT",
+      "name": "Facilities Healthcare Technician"
+    },
+    {
+      "code": "FIR",
+      "name": "Fire Science Technology"
+    },
+    {
+      "code": "FLK",
+      "name": "Folk Studies"
+    },
+    {
+      "code": "FLM",
+      "name": "Filmmaking"
+    },
+    {
+      "code": "FLS",
+      "name": "Foreign Language Studies"
+    },
+    {
+      "code": "FNS",
+      "name": "Funeral Services"
+    },
+    {
+      "code": "FPX",
+      "name": "Fluid Power"
+    },
+    {
+      "code": "FRE",
+      "name": "French Language and Literature"
+    },
+    {
+      "code": "FRM",
+      "name": "Fermentation Science"
+    },
+    {
+      "code": "FRS",
+      "name": "Fire/Rescue Science"
+    },
+    {
+      "code": "FWT",
+      "name": "Fixed Wing Flight Training"
+    },
+    {
+      "code": "FYE",
+      "name": "First Year Experience"
+    },
+    {
+      "code": "GBS",
+      "name": "Global Studies"
+    },
+    {
+      "code": "GEN",
+      "name": "General College Studies"
+    },
+    {
+      "code": "GEO",
+      "name": "Geography"
+    },
+    {
+      "code": "GER",
+      "name": "Germanic Languages and Literatures"
+    },
+    {
+      "code": "GIS",
+      "name": "Geographic Information Systems"
+    },
+    {
+      "code": "GLY",
+      "name": "Geological Sciences"
+    },
+    {
+      "code": "HEO",
+      "name": "Heavy Equipment Operation"
+    },
+    {
+      "code": "HFL",
+      "name": "Healthcare Facility Management"
+    },
+    {
+      "code": "HFO",
+      "name": "Health Facilities Orientation"
+    },
+    {
+      "code": "HFT",
+      "name": "Helicopter Flight Training"
+    },
+    {
+      "code": "HIS",
+      "name": "History"
+    },
+    {
+      "code": "HIT",
+      "name": "Health Information Technology"
+    },
+    {
+      "code": "HMS",
+      "name": "Human Services"
+    },
+    {
+      "code": "HNR",
+      "name": "Honors"
+    },
+    {
+      "code": "HOS",
+      "name": "Hospitality Management"
+    },
+    {
+      "code": "HRS",
+      "name": "Honors"
+    },
+    {
+      "code": "HSE",
+      "name": "Health Sciences Education"
+    },
+    {
+      "code": "HSM",
+      "name": "Homeland Security-Emergency Management"
+    },
+    {
+      "code": "HST",
+      "name": "Health Care Foundations"
+    },
+    {
+      "code": "HUC",
+      "name": "Health Unit Coordinator"
+    },
+    {
+      "code": "HUM",
+      "name": "Humanities"
+    },
+    {
+      "code": "ICT",
+      "name": "Industrial Chemical Technology"
+    },
+    {
+      "code": "IDL",
+      "name": "Instructional Design and Learning Technology"
+    },
+    {
+      "code": "IEC",
+      "name": "Interdisciplinary Early Childhood"
+    },
+    {
+      "code": "IES",
+      "name": "IES"
+    },
+    {
+      "code": "IET",
+      "name": "Integrated Engineering Technology"
+    },
+    {
+      "code": "IEX",
+      "name": "Industrial Core"
+    },
+    {
+      "code": "IFM",
+      "name": "Informatics"
+    },
+    {
+      "code": "IMD",
+      "name": "Graphic Design and Library Technology"
+    },
+    {
+      "code": "IMG",
+      "name": "Radiography"
+    },
+    {
+      "code": "IMT",
+      "name": "Industrial Maintenance Technology"
+    },
+    {
+      "code": "INDT",
+      "name": "Industrial Technology"
+    },
+    {
+      "code": "INF",
+      "name": "Interior Finishing"
+    },
+    {
+      "code": "INF",
+      "name": "Informatics"
+    },
+    {
+      "code": "IRW",
+      "name": "Integrated Reading and Writing"
+    },
+    {
+      "code": "IS",
+      "name": "Industrial Safety"
+    },
+    {
+      "code": "ISM",
+      "name": "Instrumentation and Process"
+    },
+    {
+      "code": "ISX",
+      "name": "Industrial Safety"
+    },
+    {
+      "code": "IT",
+      "name": "Information Technology"
+    },
+    {
+      "code": "JAT",
+      "name": "Journalism - Advertising - Telecommunications"
+    },
+    {
+      "code": "JOU",
+      "name": "Journalism"
+    },
+    {
+      "code": "JPN",
+      "name": "Japanese"
+    },
+    {
+      "code": "JUS",
+      "name": "Criminal Justice"
+    },
+    {
+      "code": "KHP",
+      "name": "Kinesiology and Health Promotion"
+    },
+    {
+      "code": "KMA",
+      "name": "Kentucky Medication Aide"
+    },
+    {
+      "code": "LIN",
+      "name": "Linguistics"
+    },
+    {
+      "code": "LIT",
+      "name": "Library Information Technology"
+    },
+    {
+      "code": "LOM",
+      "name": "Logistics and Operations Management"
+    },
+    {
+      "code": "MA",
+      "name": "Mathematics"
+    },
+    {
+      "code": "MAI",
+      "name": "Medical Assisting"
+    },
+    {
+      "code": "MAT",
+      "name": "Mathematics"
+    },
+    {
+      "code": "MBS",
+      "name": "Medical Billing Specialist"
+    },
+    {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    {
+      "code": "MES",
+      "name": "Mechatronic Systems"
+    },
+    {
+      "code": "MFG",
+      "name": "Manufacturing"
+    },
+    {
+      "code": "MGT",
+      "name": "Management"
+    },
+    {
+      "code": "MIT",
+      "name": "Medical Information Technology"
+    },
+    {
+      "code": "MKT",
+      "name": "Marketing"
+    },
+    {
+      "code": "MLT",
+      "name": "Medical Laboratory Technology"
+    },
+    {
+      "code": "MNA",
+      "name": "Medicaid Nurse Aide"
+    },
+    {
+      "code": "MNG",
+      "name": "Mining Technology"
+    },
+    {
+      "code": "MOR",
+      "name": "Medical Office Radiology"
+    },
+    {
+      "code": "MRN",
+      "name": "Marine Technology"
+    },
+    {
+      "code": "MS",
+      "name": "Mechatronic Systems"
+    },
+    {
+      "code": "MSG",
+      "name": "Massage Therapy"
+    },
+    {
+      "code": "MST",
+      "name": "Manufacturing Systems Technology"
+    },
+    {
+      "code": "MSY",
+      "name": "Masonry"
+    },
+    {
+      "code": "MT",
+      "name": "Mathematics"
+    },
+    {
+      "code": "MTF",
+      "name": "Metal Fabrication"
+    },
+    {
+      "code": "MU",
+      "name": "Music"
+    },
+    {
+      "code": "MUC",
+      "name": "Class Instruction in Music"
+    },
+    {
+      "code": "MUP",
+      "name": "Music Performance"
+    },
+    {
+      "code": "MUS",
+      "name": "Music"
+    },
+    {
+      "code": "MVC",
+      "name": "Metroversity"
+    },
+    {
+      "code": "NAA",
+      "name": "Nursing Assistant"
+    },
+    {
+      "code": "NFS",
+      "name": "Nutrition and Food Science"
+    },
+    {
+      "code": "NIP",
+      "name": "Nursing Integrated Program"
+    },
+    {
+      "code": "NMI",
+      "name": "Nuclear Medicine Imaging"
+    },
+    {
+      "code": "NPN",
+      "name": "Practical Nursing"
+    },
+    {
+      "code": "NRS",
+      "name": "Nursing"
+    },
+    {
+      "code": "NSG",
+      "name": "Nursing"
+    },
+    {
+      "code": "ORP",
+      "name": "Orthotics and Prosthetics Technology"
+    },
+    {
+      "code": "OST",
+      "name": "Office Systems Technology"
+    },
+    {
+      "code": "OTA",
+      "name": "Occupational Therapy Assistant"
+    },
+    {
+      "code": "OTAI",
+      "name": "Occupational Therapy Assistant-Integrated"
+    },
+    {
+      "code": "PDR",
+      "name": "Professional Development and Regulatory Training"
+    },
+    {
+      "code": "PGL",
+      "name": "Paralegal Technology"
+    },
+    {
+      "code": "PGY",
+      "name": "Physiology"
+    },
+    {
+      "code": "PHA",
+      "name": "Pharmacy"
+    },
+    {
+      "code": "PHB",
+      "name": "Phlebotomy"
+    },
+    {
+      "code": "PHI",
+      "name": "Philosophy"
+    },
+    {
+      "code": "PHS",
+      "name": "UTC Physics"
+    },
+    {
+      "code": "PHX",
+      "name": "Physics"
+    },
+    {
+      "code": "PHY",
+      "name": "Physics"
+    },
+    {
+      "code": "PLB",
+      "name": "Plumbing"
+    },
+    {
+      "code": "PLW",
+      "name": "Project Lead The Way"
+    },
+    {
+      "code": "PMX",
+      "name": "Power Mechanics/Measurement"
+    },
+    {
+      "code": "POL",
+      "name": "Political Science"
+    },
+    {
+      "code": "PS",
+      "name": "Political Science"
+    },
+    {
+      "code": "PSA",
+      "name": "Professional Artist"
+    },
+    {
+      "code": "PSC",
+      "name": "Professional Studio Artist"
+    },
+    {
+      "code": "PSM",
+      "name": "Profession Studio Artist Music"
+    },
+    {
+      "code": "PSY",
+      "name": "Psychology"
+    },
+    {
+      "code": "PTA",
+      "name": "Physical Therapist Assistant"
+    },
+    {
+      "code": "QMS",
+      "name": "Quality Management Systems"
+    },
+    {
+      "code": "RAE",
+      "name": "Russian and Eastern Studies"
+    },
+    {
+      "code": "RCP",
+      "name": "Respiratory Care Practitioner"
+    },
+    {
+      "code": "RDG",
+      "name": "Reading"
+    },
+    {
+      "code": "REA",
+      "name": "Real Estate"
+    },
+    {
+      "code": "REL",
+      "name": "Religious Studies"
+    },
+    {
+      "code": "ROB",
+      "name": "Robotics"
+    },
+    {
+      "code": "RTV",
+      "name": "Radio/TV"
+    },
+    {
+      "code": "SCI",
+      "name": "Science"
+    },
+    {
+      "code": "SDC",
+      "name": "Student Development"
+    },
+    {
+      "code": "SED",
+      "name": "Special Education"
+    },
+    {
+      "code": "SFA",
+      "name": "Safety and First Aid"
+    },
+    {
+      "code": "SMT",
+      "name": "Surveying"
+    },
+    {
+      "code": "SOC",
+      "name": "Sociology"
+    },
+    {
+      "code": "SPA",
+      "name": "Spanish Language and Literature"
+    },
+    {
+      "code": "STA",
+      "name": "Statistics"
+    },
+    {
+      "code": "STN",
+      "name": "Surgical Technology"
+    },
+    {
+      "code": "SUR",
+      "name": "Surgical Technology"
+    },
+    {
+      "code": "SUS",
+      "name": "Sustainability"
+    },
+    {
+      "code": "SWK",
+      "name": "Social Work"
+    },
+    {
+      "code": "TA",
+      "name": "Theatre"
+    },
+    {
+      "code": "TEC",
+      "name": "Technical Communication"
+    },
+    {
+      "code": "TES",
+      "name": "Teaching English to Speakers of Other Languages"
+    },
+    {
+      "code": "THA",
+      "name": "Theatre"
+    },
+    {
+      "code": "TLH",
+      "name": "Telehealth Technician Assistant"
+    },
+    {
+      "code": "TNT",
+      "name": "Truck Driving"
+    },
+    {
+      "code": "TRN",
+      "name": "Transfer"
+    },
+    {
+      "code": "TRU",
+      "name": "Truck Driving"
+    },
+    {
+      "code": "UCS",
+      "name": "Utility Construction Systems"
+    },
+    {
+      "code": "UST",
+      "name": "Unmanned Systems Technology"
+    },
+    {
+      "code": "VCA",
+      "name": "Visual Communications Art and Design"
+    },
+    {
+      "code": "VCC",
+      "name": "Visual Communications Core"
+    },
+    {
+      "code": "VCM",
+      "name": "Visual Communications Multimedia"
+    },
+    {
+      "code": "VCP",
+      "name": "Visual Communications Printing"
+    },
+    {
+      "code": "VET",
+      "name": "Veterinary Technology"
+    },
+    {
+      "code": "VMI",
+      "name": "Volumetric Medical Imaging"
+    },
+    {
+      "code": "WGS",
+      "name": "Womens Studies"
+    },
+    {
+      "code": "WLD",
+      "name": "Welding"
+    },
+    {
+      "code": "WMT",
+      "name": "WMT"
+    },
+    {
+      "code": "WPP",
+      "name": "Workplace Principles"
+    },
+    {
+      "code": "ZOO",
+      "name": "Zoo Technology"
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://catalog.kctcs.edu/course-search/",
+      "data": null
+    },
+    {
+      "method": "GET",
+      "url": "https://catalog.kctcs.edu/course-search/fose.css?1777637245548",
+      "data": null
+    },
+    {
+      "method": "GET",
+      "url": "https://catalog.kctcs.edu/course-search/fose.js?1777637245548",
+      "data": null
+    },
+    {
+      "method": "POST",
+      "url": "https://catalog.kctcs.edu/course-search/api/?page=fose&route=load-filter-data",
+      "data": "%7B%22srcdb%22%3A%222025%22%7D"
+    }
+  ],
+  "responses": [
+    {
+      "url": "https://catalog.kctcs.edu/course-search/api/?page=fose&route=load-filter-data",
+      "status": 200,
+      "preview": "{}"
+    }
+  ]
+}

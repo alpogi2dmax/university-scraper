@@ -1,0 +1,528 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+		<meta charset="utf-8">
+		<meta name="description" content="Search Courses">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Search Courses</title>
+		<link rel="stylesheet" href="/js/lfjs.css">
+		<link rel="stylesheet" href="/fonts/font-awesome/font-awesome.min.css">
+		<link rel="stylesheet" href="fose.css?1777637245548">
+		<link rel="shortcut icon" href="/favicon.ico">
+		<script>
+			function isIOS() {
+				return ['iPad Simulator', 'iPhone Simulator', 'iPod Simulator',	'iPad',	'iPhone', 'iPod'].includes(navigator.platform) || (navigator.userAgent.includes("Mac") && "ontouchend" in document)
+			}
+
+			if(isIOS()){
+				const viewportmeta = document.querySelector('meta[name=viewport]');
+				viewportmeta.setAttribute('content', "initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0");
+			}
+		</script>
+		<script>
+		var foseConfig = {
+			apiURL: "api/?page=fose",
+			context: "fose",
+			canCreateCart: true,
+			textAPIError: "Sorry, we were unable to process your request",
+			textLoading: "Loading...",
+			textSearching: "Searching...",
+			textNotOffered: "This course is not currently being offered",
+			textTooBroad: "Search too broad, please use the search fields to narrow your results",
+			textCriteriaInvalid: "Search criteria has errors, please fix all errors to continue",
+			textValueVaries: "Varies by section",
+			textAmbiguousCartTerm: "To view your primary cart, please select a specific term first",
+			textInvalidCartName: "Cart name is invalid.  It must not be empty and cannot contain pipe characters.",
+			textCartIsReadOnly: "The specified cart is read-only and cannot be modified",
+			textSectionInCart: "This section is in your cart",
+			textConfirmClearCart: "Are you sure you want to clear the contents of this cart?",
+			textUpdateCartFailed: "Your cart could not be updated, please try again.  Error:",
+			textRegisteredSection: "You are registered for this section",
+			textCourseTaken: "You have taken this course",
+			textCourseTakenEquiv: "You have taken a course that is equivalent to this",
+			textSectionCanceled: "Canceled section",
+			textSectionFull: "This section is full",
+			textNoResultsFound: "No Results Found",
+			textCartContents: "Cart Contents",
+			textSearchResults: "Search Results",
+			textError: "Error",
+			textCart: "Cart",
+			textPlan: "Plan",
+			textPlanSnapshot: "Snapshot",
+			textPlanNoTermAssigned: null,
+			textPlanCourseNotOffered: "Course Not Offered",
+			textPlanOptionCleanedup: "Squash Old Terms",
+			textCouldNotProcessRequest: "Sorry, something went wrong and we were unable to process your request.  Please try again.",
+			textResetSearch: "Reset Search",
+			textClearCart: "Clear Cart",
+			textDeleteCart: "Delete Cart",
+			textSearchCriteria: "Search Criteria",
+			textShortTerm: "Term",
+			textSectionNumber: "Section Number",
+			textMeets: "Meets",
+			textInstructor: "Instructor",
+			textAddToCart: "ADD TO CART",
+			textRemoveFromCart: "REMOVE FROM CART",
+			textTermCalendar: "Term Calendar",
+			textSelectedSection: "Selected Section",
+			textShowAll: "SHOW ALL",
+			textCourse: "Course",
+			textCalendar: "Calendar",
+			textInstructorStaff: "Staff",
+			textInstructorTeam: "Team",
+			textSectionOnWaitlist: "You are on the waitlist for this section",
+			textSectionOnWaitlistPosition: "You are on the waitlist for this section in position:",
+			textTerm: "Term",
+			textManageCourse: "MANAGE COURSE",
+			textProgramsCatalogLink: "the Catalog",
+			textAdvisingPIN: "Advising PIN",
+			textCartAddSuccess: "Added {{ section.code }}",
+			textCartRemoveSuccess: "Removed {{ section.code }}",
+			textCartAddError: "Error - Could not add {{ section.code }}",
+			textCartRemoveError: "Error - Could not remove {{ section.code }}",
+			notifyOnCartOperations: true,
+			calendarGroups: "LEC,SEM,LAB",
+			calendarColors: ["#c6dbef,#08519c","#c7e9c0,#006d2c","#fee6ce,#d94801","#d9d9d9,#252525"],
+			calendarAssocSections: false,
+			calendarAssocSectionsIcon: true,
+			calendarAssocSectionsCrn: true,
+			calendarAssocSectionsMp: true,
+			calendarAssocSectionsInstr: true,
+			calendarAssocUpdateOnClick: false,
+			calendarTbaSections: true,
+			calendarTbaSectionsIcon: true,
+			calendarTbaSectionsTerm: false,
+			calendarTbaSectionsSectionNo: true,
+			calendarTbaSectionsSchd: true,
+			calendarTbaSectionsInstr: true,
+			calendarTbaUpdateOnClick: false,
+			itemName: "course",
+			itemsName: "courses",
+			courseRegex: "[A-Z]{3}\\s+[0-9]{2,4}[A-Z]?",
+			searchRegexes: {"regex":"[A-Z]{3}\\s+[0-9]{2,4}[A-Z]?","appearsIn":"keyword","mapsTo":"alias","regexFlags":""},
+			haveCART: null,
+			promotedScreens: {},
+			collapse: {"groupByPrimary":"key","groupBySecondary":null,"keyField":"key","countFields":null,"rollupFields":null,"rollupSomeFields":null,"rollupEveryFields":null},
+			sis: "peoplesoft",
+			fuseURL: "api/?page=sisproxy",
+			userRecordURL: null,
+			codeMapping: {},
+			srcDBs: [{"code":"2025","name":"2025-2026","short":"2025","contains":"","status":"","flags":""},{"code":"2024","name":"2024-2025","short":"2024","contains":"","status":"","flags":""},{"code":"2023","name":"2023-2024","short":"2023","contains":"","status":"","flags":""},{"code":"2022","name":"2022-2023","short":"2022","contains":"","status":"","flags":""},{"code":"2021","name":"2021-2022-migration","short":"2021","contains":"","status":"","flags":""}],
+			haveSAM: null,
+			authWindowFeatures: "height=600,width=800,left=100,top=100",
+			authURL: null,
+			textTermCalendarDisclaimer: "*Class breaks (including holidays) are not displayed. Consult the academic calendar for class breaks and individual class syllabi for exceptions to the published class meeting dates/times.",
+			displayTermCal: false
+		};
+		</script>
+	</head>
+	<body class="user-anon screens--samenabled--off screens--isprod--on" data-swipe-key="d3b8b01ca8d27fd196fff66cef944cd8">
+		<div id="modal" class="modal"><div id="modal__content" class="modal__content"></div></div>
+		<header class="banner" role="banner">
+			<h1 class="banner__title">COURSE SEARCH</h1>
+		</header>
+
+		<main class="panels" style="transition-duration: 300ms; transform: translateX(0px);">
+			<div class="panel panel--visible panel--kind-root panel--left" data-panel-id="0">
+				<div class="panel__content" tabindex="0">
+					<div class="panel__head">
+						<h2>Search Courses</h2>
+					</div>
+					<div class="panel__body" data-search-data-provider="search-panel">
+						<form id="search-form"><div id="search-button-sticky-container" style="width: 349px;"><button class="btn btn--full" id="search-button-sticky" data-action="search" type="submit">SEARCH</button></div>
+	<div id="crit-section-1464624409188" class="section"><div id="crit-content-1464624409188" class="section__content">
+		<div class="form-group">
+<label for="crit-keyword" class="sr-only">Keyword</label><input type="text" id="crit-keyword" class="form-control" placeholder="Keyword">
+		</div>
+		<div class="form-group">
+<button class="btn btn--full" id="search-button" data-action="search" type="submit">SEARCH</button>
+
+		</div>
+		<div class="form-group">
+<button class="btn btn--full" id="reset-button" data-action="panel-home" type="button">Reset</button>
+
+		</div>
+	</div></div>
+	<div id="crit-section-1464797400962" class="section"><h3 class="section__title">Advanced Search</h3><div id="crit-content-1464797400962" class="section__content">
+		<div class="form-group">
+<label for="crit-subject" class="sr-only">Subject</label>
+<div class="seligo-container" data-mode="inline"><div class="seligo-cover" aria-label="Any Subject, Subject" tabindex="0" role="button" style="height: 34px; left: 0px; top: 0px; width: 329px;"></div><select id="crit-subject" class="form-control seligo-desktop seligo-original" data-type="single-column" data-seligo-label="Subject" tabindex="-1">
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+<option value="">Any Subject</option><option value=""> - </option><option value="A&amp;S">A&amp;S - Arts &amp; Sciences</option><option value="A-S">A-S - Drawing</option><option value="ACC">ACC - Accounting</option><option value="ACH">ACH - Architectural Technology</option><option value="ACR">ACR - Air Conditioning and Refrigeration</option><option value="ACT">ACT - Accounting</option><option value="ADX">ADX - Automotive Technology</option><option value="AEG">AEG - Additive Engineering Technology</option><option value="AER">AER - Aeronautics</option><option value="AET">AET - Applied Engineering Technology</option><option value="AFS">AFS - Air Force Studies</option><option value="AGR">AGR - Agriculture</option><option value="AH">AH - Art History</option><option value="AHS">AHS - Allied Health</option><option value="AIS">AIS - AIS</option><option value="AIT">AIT - Automation and Industrial Technology</option><option value="AMS">AMS - American Military Studies</option><option value="AMT">AMT - Aviation Maintenance Technology</option><option value="ANA">ANA - Anatomy and Neurobiology</option><option value="ANT">ANT - Anthropology</option><option value="APS">APS - Apprenticeship Studies</option><option value="APT">APT - Applied Process Technology</option><option value="ARC">ARC - Architecture/Construction</option><option value="ARI">ARI - Academic Related Instruction</option><option value="ART">ART - Art</option><option value="ASL">ASL - American Sign Language</option><option value="AST">AST - Astronomy</option><option value="ATE">ATE - Aviation/Airway Management</option><option value="AUT">AUT - Automotive Technology</option><option value="BAS">BAS - Business Administration Systems</option><option value="BBT">BBT - Broadband Technology</option><option value="BET">BET - Business Education Technology</option><option value="BEX">BEX - Basic Electricity</option><option value="BIO">BIO - Biological Sciences</option><option value="BIT">BIT - Business and Industry Topics</option><option value="BRX">BRX - Blueprint Reading</option><option value="BSE">BSE - Building Science Engineering</option><option value="BTN">BTN - Biotechnology Laboratory Technician</option><option value="BTS">BTS - Biomedical Technology Systems</option><option value="BUS">BUS - Business</option><option value="CAD">CAD - Computer-Aided Design</option><option value="CAR">CAR - Construction/Carpentry</option><option value="CDH">CDH - Community Dental Health</option><option value="CET">CET - Civil Engineering Technology</option><option value="CHE">CHE - Chemistry</option><option value="CHI">CHI - Chinese</option><option value="CHW">CHW - Community Health Worker</option><option value="CIT">CIT - Computer Information Technology</option><option value="CLT">CLT - Clinical Laboratory Technician</option><option value="CMM">CMM - Computerized Manufacturing &amp; Machining</option><option value="COE">COE - Cooperative Education</option><option value="COED">COED - Cooperative Education</option><option value="COM">COM - Communications</option><option value="COS">COS - Cosmetology</option><option value="CPR">CPR - Cardiopulmonary Resuscitation</option><option value="CRA">CRA - Building Controls Technician</option><option value="CRJ">CRJ - Criminal Justice</option><option value="CRT">CRT - Auto Body/Collision Repair Tec</option><option value="CS">CS - Computer Science</option><option value="CUL">CUL - Culinary Arts</option><option value="CYS">CYS - Cybersecurity</option><option value="DAH">DAH - Dental Hygiene</option><option value="DAS">DAS - Dental Assisting</option><option value="DGD">DGD - Digital Game and Simulation Design</option><option value="DHG">DHG - Dental Hygiene</option><option value="DHP">DHP - Dental Hygiene</option><option value="DIT">DIT - Diesel Technology</option><option value="DLC">DLC - Digital Literacy</option><option value="DMI">DMI - Radiologic Technology</option><option value="DMS">DMS - Diagnostic Medical Sonographer</option><option value="DPT">DPT - 3D Printing</option><option value="DRE">DRE - Developmental</option><option value="ECO">ECO - Economics</option><option value="ED">ED - Education</option><option value="EDM">EDM - Education</option><option value="EDP">EDP - Educational and Counseling Psychology</option><option value="EDU">EDU - Education</option><option value="EE">EE - Electrical Engineering</option><option value="EES">EES - Electronics</option><option value="EET">EET - Electrical Technology</option><option value="EETS">EETS - Electronics Technology</option><option value="EFM">EFM - Economics</option><option value="EGR">EGR - Engineering</option><option value="EGY">EGY - Energy Technologies</option><option value="ELT">ELT - Engineering &amp; Electronics Technology</option><option value="EM">EM - Engineering Mechanics</option><option value="EMS">EMS - Paramedic/Allied Health</option><option value="ENC">ENC - English Composition</option><option value="ENG">ENG - English</option><option value="ENGT">ENGT - Engineering Technology</option><option value="EQM">EQM - Equine Management</option><option value="EQS">EQS - Equine Studies</option><option value="ESL">ESL - English as a Second Language</option><option value="ESP">ESP - Energy Systems</option><option value="EST">EST - Environmental Science Technology</option><option value="ETE">ETE - Engineering Technology</option><option value="ETT">ETT - ETT</option><option value="EX">EX - Experiential Education</option><option value="FAM">FAM - Family Studies</option><option value="FCC">FCC - FCC</option><option value="FHT">FHT - Facilities Healthcare Technician</option><option value="FIR">FIR - Fire Science Technology</option><option value="FLK">FLK - Folk Studies</option><option value="FLM">FLM - Filmmaking</option><option value="FLS">FLS - Foreign Language Studies</option><option value="FNS">FNS - Funeral Services</option><option value="FPX">FPX - Fluid Power</option><option value="FRE">FRE - French Language and Literature</option><option value="FRM">FRM - Fermentation Science</option><option value="FRS">FRS - Fire/Rescue Science</option><option value="FWT">FWT - Fixed Wing Flight Training</option><option value="FYE">FYE - First Year Experience</option><option value="GBS">GBS - Global Studies</option><option value="GEN">GEN - General College Studies</option><option value="GEO">GEO - Geography</option><option value="GER">GER - Germanic Languages and Literatures</option><option value="GIS">GIS - Geographic Information Systems</option><option value="GLY">GLY - Geological Sciences</option><option value="HEO">HEO - Heavy Equipment Operation</option><option value="HFL">HFL - Healthcare Facility Management</option><option value="HFO">HFO - Health Facilities Orientation</option><option value="HFT">HFT - Helicopter Flight Training</option><option value="HIS">HIS - History</option><option value="HIT">HIT - Health Information Technology</option><option value="HMS">HMS - Human Services</option><option value="HNR">HNR - Honors</option><option value="HOS">HOS - Hospitality Management</option><option value="HRS">HRS - Honors</option><option value="HSE">HSE - Health Sciences Education</option><option value="HSM">HSM - Homeland Security-Emergency Management</option><option value="HST">HST - Health Care Foundations</option><option value="HUC">HUC - Health Unit Coordinator</option><option value="HUM">HUM - Humanities</option><option value="ICT">ICT - Industrial Chemical Technology</option><option value="IDL">IDL - Instructional Design and Learning Technology</option><option value="IEC">IEC - Interdisciplinary Early Childhood</option><option value="IES">IES - IES</option><option value="IET">IET - Integrated Engineering Technology</option><option value="IEX">IEX - Industrial Core</option><option value="IFM">IFM - Informatics</option><option value="IMD">IMD - Graphic Design and Library Technology</option><option value="IMG">IMG - Radiography</option><option value="IMT">IMT - Industrial Maintenance Technology</option><option value="INDT">INDT - Industrial Technology</option><option value="INF">INF - Interior Finishing</option><option value="INF">INF - Informatics</option><option value="IRW">IRW - Integrated Reading and Writing</option><option value="IS">IS - Industrial Safety</option><option value="ISM">ISM - Instrumentation and Process</option><option value="ISX">ISX - Industrial Safety</option><option value="IT">IT - Information Technology</option><option value="JAT">JAT - Journalism - Advertising - Telecommunications</option><option value="JOU">JOU - Journalism</option><option value="JPN">JPN - Japanese</option><option value="JUS">JUS - Criminal Justice</option><option value="KHP">KHP - Kinesiology and Health Promotion</option><option value="KMA">KMA - Kentucky Medication Aide</option><option value="LIN">LIN - Linguistics</option><option value="LIT">LIT - Library Information Technology</option><option value="LOM">LOM - Logistics and Operations Management</option><option value="MA">MA - Mathematics</option><option value="MAI">MAI - Medical Assisting</option><option value="MAT">MAT - Mathematics</option><option value="MBS">MBS - Medical Billing Specialist</option><option value="ME">ME - Mechanical Engineering</option><option value="MES">MES - Mechatronic Systems</option><option value="MFG">MFG - Manufacturing</option><option value="MGT">MGT - Management</option><option value="MIT">MIT - Medical Information Technology</option><option value="MKT">MKT - Marketing</option><option value="MLT">MLT - Medical Laboratory Technology</option><option value="MNA">MNA - Medicaid Nurse Aide</option><option value="MNG">MNG - Mining Technology</option><option value="MOR">MOR - Medical Office Radiology</option><option value="MRN">MRN - Marine Technology</option><option value="MS">MS - Mechatronic Systems</option><option value="MSG">MSG - Massage Therapy</option><option value="MST">MST - Manufacturing Systems Technology</option><option value="MSY">MSY - Masonry</option><option value="MT">MT - Mathematics</option><option value="MTF">MTF - Metal Fabrication</option><option value="MU">MU - Music</option><option value="MUC">MUC - Class Instruction in Music</option><option value="MUP">MUP - Music Performance</option><option value="MUS">MUS - Music</option><option value="MVC">MVC - Metroversity</option><option value="NAA">NAA - Nursing Assistant</option><option value="NFS">NFS - Nutrition and Food Science</option><option value="NIP">NIP - Nursing Integrated Program</option><option value="NMI">NMI - Nuclear Medicine Imaging</option><option value="NPN">NPN - Practical Nursing</option><option value="NRS">NRS - Nursing</option><option value="NSG">NSG - Nursing</option><option value="ORP">ORP - Orthotics and Prosthetics Technology</option><option value="OST">OST - Office Systems Technology</option><option value="OTA">OTA - Occupational Therapy Assistant</option><option value="OTAI">OTAI - Occupational Therapy Assistant-Integrated</option><option value="PDR">PDR - Professional Development and Regulatory Training</option><option value="PGL">PGL - Paralegal Technology</option><option value="PGY">PGY - Physiology</option><option value="PHA">PHA - Pharmacy</option><option value="PHB">PHB - Phlebotomy</option><option value="PHI">PHI - Philosophy</option><option value="PHS">PHS - UTC Physics</option><option value="PHX">PHX - Physics</option><option value="PHY">PHY - Physics</option><option value="PLB">PLB - Plumbing</option><option value="PLW">PLW - Project Lead The Way</option><option value="PMX">PMX - Power Mechanics/Measurement</option><option value="POL">POL - Political Science</option><option value="PS">PS - Political Science</option><option value="PSA">PSA - Professional Artist</option><option value="PSC">PSC - Professional Studio Artist</option><option value="PSM">PSM - Profession Studio Artist Music</option><option value="PSY">PSY - Psychology</option><option value="PTA">PTA - Physical Therapist Assistant</option><option value="QMS">QMS - Quality Management Systems</option><option value="RAE">RAE - Russian and Eastern Studies</option><option value="RCP">RCP - Respiratory Care Practitioner</option><option value="RDG">RDG - Reading</option><option value="REA">REA - Real Estate</option><option value="REL">REL - Religious Studies</option><option value="ROB">ROB - Robotics</option><option value="RTV">RTV - Radio/TV</option><option value="SCI">SCI - Science</option><option value="SDC">SDC - Student Development</option><option value="SED">SED - Special Education</option><option value="SFA">SFA - Safety and First Aid</option><option value="SMT">SMT - Surveying</option><option value="SOC">SOC - Sociology</option><option value="SPA">SPA - Spanish Language and Literature</option><option value="STA">STA - Statistics</option><option value="STN">STN - Surgical Technology</option><option value="SUR">SUR - Surgical Technology</option><option value="SUS">SUS - Sustainability</option><option value="SWK">SWK - Social Work</option><option value="TA">TA - Theatre</option><option value="TEC">TEC - Technical Communication</option><option value="TES">TES - Teaching English to Speakers of Other Languages</option><option value="THA">THA - Theatre</option><option value="TLH">TLH - Telehealth Technician Assistant</option><option value="TNT">TNT - Truck Driving</option><option value="TRN">TRN - Transfer</option><option value="TRU">TRU - Truck Driving</option><option value="UCS">UCS - Utility Construction Systems</option><option value="UST">UST - Unmanned Systems Technology</option><option value="VCA">VCA - Visual Communications Art and Design</option><option value="VCC">VCC - Visual Communications Core</option><option value="VCM">VCM - Visual Communications Multimedia</option><option value="VCP">VCP - Visual Communications Printing</option><option value="VET">VET - Veterinary Technology</option><option value="VMI">VMI - Volumetric Medical Imaging</option><option value="WGS">WGS - Womens Studies</option><option value="WLD">WLD - Welding</option><option value="WMT">WMT - WMT</option><option value="WPP">WPP - Workplace Principles</option><option value="ZOO">ZOO - Zoo Technology</option></select></div>
+
+		</div>
+		<div class="form-group">
+<div class="grid4 header">Attribute Search</div>
+		</div>
+		<div class="form-group">
+<div><input type="checkbox" id="crit-crse_attr_cols" value="Y"> <label for="crit-crse_attr_cols">College Success Course</label></div>
+		</div>
+		<div class="form-group">
+<div><input type="checkbox" id="crit-course_attribute" value="Y"> <label for="crit-course_attribute">Digital Literacy</label></div>
+		</div>
+		<div class="form-group">
+<div><input type="checkbox" id="crit-crse_attr_herritage" value="Y"> <label for="crit-crse_attr_herritage">Heritage</label></div>
+		</div>
+		<div class="form-group">
+<div><input type="checkbox" id="crit-crse_attr_hummanities" value="Y"> <label for="crit-crse_attr_hummanities">Humanities</label></div>
+		</div>
+		<div class="form-group">
+<div><input type="checkbox" id="crit-crse_attr_ns" value="Y"> <label for="crit-crse_attr_ns">Natural Science</label></div>
+		</div>
+		<div class="form-group">
+<div><input type="checkbox" id="crit-crse_attr_oc" value="Y"> <label for="crit-crse_attr_oc">Oral Communication</label></div>
+		</div>
+		<div class="form-group">
+<div><input type="checkbox" id="crit-crse_attr_qr" value="Y"> <label for="crit-crse_attr_qr">Quantitative Reasoning</label></div>
+		</div>
+		<div class="form-group">
+<div><input type="checkbox" id="crit-crse_attr_qr_aas" value="Y"> <label for="crit-crse_attr_qr_aas">Quantitative Reasoning AAS</label></div>
+		</div>
+		<div class="form-group">
+<div><input type="checkbox" id="crit-crse_attr_sb" value="Y"> <label for="crit-crse_attr_sb">Social/Behavioral Science</label></div>
+		</div>
+		<div class="form-group">
+<div><input type="checkbox" id="crit-crse_attr_wc" value="Y"> <label for="crit-crse_attr_wc">Written Communication</label></div>
+		</div>
+	</div></div>
+						</form>
+						<a href="#" id="deep-link-tag" data-group="" data-key="" data-srcdb="" data-action="result-detail" style="display: none;"></a>
+					</div>
+				</div>
+			</div>
+			<div class="panel panel--kind-results panel--visible" data-panel-id="1" style="left: 350px;"><div class="panel__content" tabindex="0"><div class="panel__head">
+<a href="#" class="panel__back icon-link" data-action="panel-back" aria-label="Back">
+<i class="fa fa-caret-left" aria-hidden="true"></i>
+</a>
+<h2>Search Results</h2>
+<a href="#" class="panel__home icon-link icon-link--labelled" data-action="panel-home" aria-label="Home">
+<i class="fa fa-home" aria-hidden="true"></i>
+<span class="icon-link__label">Reset Search</span>
+</a>
+</div><div class="panel__info-bar"><div class="panel__info-bar-text" aria-live="polite">Found <strong>2</strong> courses</div>
+<a href="#" class="panel__info-bar-button" data-action="reset-search">
+<i class="fa fa-home"></i>
+Reset Search
+</a></div><div class="panel__body"><div class="result result--group-start">
+<a href="#" data-group="key:302" data-key="key:302" data-matched="key:302" data-srcdb="2025" class="result__link" data-action="result-detail">
+<span class="result__headline">
+<span class="result__code">ACC 201</span>
+<span class="result__title">Financial Accounting</span>
+</span></a>
+<!-- <a href="#" data-group="key:302" data-key="key:302" data-matched="key:302" data-srcdb="2025" class="result__link" data-action="show-section-options"><i class="fa fa-ellipsis-v"></i><span class="sr-only">Click to expand additional options</span></a> -->
+</div>
+
+<div class="result result--group-start">
+<a href="#" data-group="key:1" data-key="key:1" data-matched="key:1" data-srcdb="2025" class="result__link" data-action="result-detail">
+<span class="result__headline">
+<span class="result__code">ACC 202</span>
+<span class="result__title">Managerial Accounting</span>
+</span></a>
+<!-- <a href="#" data-group="key:1" data-key="key:1" data-matched="key:1" data-srcdb="2025" class="result__link" data-action="show-section-options"><i class="fa fa-ellipsis-v"></i><span class="sr-only">Click to expand additional options</span></a> -->
+</div>
+
+<div class="result-criteria">
+<strong>Search Criteria</strong>
+<ul class="result-criteria__list"><li class="result-criteria__item">Subject: ACC - Accounting</li></ul>
+</div>
+
+</div></div>
+
+</div><div class="empty-space empty-space--hidden empty-space--removed" style="transition-duration: 300ms; transform: translateX(0px);">
+				<div class="empty-space__content">
+					<div class="glass">
+						<div class="glass__content">
+							<h2>Welcome to Course Search</h2>
+							<p>Use the search panel on the left to find courses by prefix and number, topics of interest by keyword, or courses by attribute category of interest.&nbsp;&nbsp;</p>
+						</div>
+					</div>
+				</div>
+				<div class="empty-space__version">
+116.63.21
+				</div>
+			</div>
+		</main>
+		<div id="notifications" aria-atomic="false" role="status" aria-live="polite" style="position: fixed; width: 350px; max-width: 90vw; padding: 1em; z-index: 3000; bottom: 0px; right: 0px;"></div>
+
+		
+
+		<script src="fose.js?1777637245548"></script>
+		<script src="/js/lfjs.js"></script>
+
+	
+
+<div class="seligo-drop" role="application" data-mode="inline"><div class="seligo-remove"></div><div class="seligo-current"></div><label for="seligo-search-1" class="sr-only">Search</label><div class="seligo-search-container"><input type="text" id="seligo-search-1" class="seligo-search"></div><div class="seligo-options"></div><div class="seligo-aria-message sr-only" aria-live="polite"></div></div><div id="sam-login" class="sam-login screen noscript inactivescreen" role="dialog">
+			<div class="sam-login-header">
+				SAM Login
+			</div>
+
+			<div class="sam-login-body">
+				<div class="login-section message">
+					<p>Area for a message of some kind</p>
+				</div>
+
+				<div class="login-section debug" id="debug-area"><p>Some Text</p></div>
+			</div>
+			<div class="buttons clearfix">
+				<div class="cancel">
+					<button class="btn-cancel inline-btn btn">Cancel</button>
+					<button class="inline-btn btn-login btn">Login</button>
+				</div>
+			</div>
+		</div></body></html>

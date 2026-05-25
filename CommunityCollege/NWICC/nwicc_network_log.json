@@ -1,0 +1,131 @@
+{
+  "requests": [
+    "[GET] https://myselfservice.nwicc.edu/Student/Courses",
+    "[GET] https://myselfservice.nwicc.edu/Student/bundles/dompurify?v=HMkfEja-7X7WEoLFURCZdKgund4",
+    "[GET] https://myselfservice.nwicc.edu/Student/content/themes/base/css?v=uXbNZZZJYHLAAdE5uem-D3L-LdY",
+    "[GET] https://myselfservice.nwicc.edu/Student/content/css?v=eBoClRrKJ8J0A90cFHFb1eDi4jE",
+    "[GET] https://myselfservice.nwicc.edu/Student/content/themeoverrides?v=2kOY2bP6AxOQUQUYOWhSh8B_XPI",
+    "[GET] https://myselfservice.nwicc.edu/Student/content/cssoverrides?v=SV7zZb8a_OqQCUDcviorxSCtssI",
+    "[GET] https://myselfservice.nwicc.edu/Student/bundles/respondjs?v=UJNQO7K6TO09f6kxVfhw49S-57Y",
+    "[GET] https://myselfservice.nwicc.edu/Student/bundles/jquery?v=FuMHYU9VjS8L6kvAShAdGaO9piA",
+    "[GET] https://myselfservice.nwicc.edu/Student/bundles/modernizr?v=WJWkHG5k8MXDZH_gxm5oEvqI-8U",
+    "[GET] https://myselfservice.nwicc.edu/Student/bundles/polyfills?v=tkCWdSscTfKyYCCv7KyKIbnFxKE",
+    "[GET] https://myselfservice.nwicc.edu/Student/bundles/globalscripts?v=6GidzE2jl5i0rA_d-WbN9en4jJg",
+    "[GET] https://myselfservice.nwicc.edu/Student/bundles/guesthomecoursecatalogscripts?v=5jMVPkmi-NpHoG3LU9NKJaaleC4",
+    "[GET] https://myselfservice.nwicc.edu/Student/bundles/requirejs?v=cSuG28-PwKUMOs5P8ago2Iuj2t4",
+    "[GET] https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic,700,700italic",
+    "[GET] https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVc.ttf",
+    "[GET] https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4gaVc.ttf",
+    "[GET] https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWVAexQ.ttf",
+    "[GET] https://myselfservice.nwicc.edu/Student/Courses/GetCatalogAdvancedSearch",
+    "[GET] https://myselfservice.nwicc.edu/Student/scripts/Components/Spinner/_Spinner.js?v=3.9.0.9",
+    "[GET] https://myselfservice.nwicc.edu/Student/scripts/Components/ModalSpinner/_ModalSpinner.js?v=3.9.0.9",
+    "[GET] https://myselfservice.nwicc.edu/Student/scripts/text.js?v=3.9.0.9",
+    "[GET] https://myselfservice.nwicc.edu/Student/scripts/Components/Spinner/_Spinner.html?v=3.9.0.9",
+    "[GET] https://myselfservice.nwicc.edu/Student/scripts/Components/ModalSpinner/_ModalSpinner.html?v=3.9.0.9"
+  ],
+  "responses": [
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/bundles/dompurify?v=HMkfEja-7X7WEoLFURCZdKgund4",
+      "ct": "text/javascript; charset=UTF-8",
+      "preview": "/*! @license DOMPurify 3.3.0 | (c) Cure53 and other contributors | Released under the Apache license 2.0 and Mozilla Public License 2.0 | github.com/cure53/DOMPurify/blob/3.3.0/LICENSE */\n!function(e,t){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=t():\"function\"==typeof define&&define.amd?define(t):(e=\"undefined\"!=typeof globalThis?globalThis:e||self).DOMPurify=t()}(this,(fu"
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/content/themes/base/css?v=uXbNZZZJYHLAAdE5uem-D3L-LdY",
+      "ct": "text/css; charset=UTF-8",
+      "preview": ".ui-accordion{width:100%}.ui-accordion .ui-accordion-header{cursor:pointer;position:relative;margin-top:1px;zoom:1}.ui-accordion .ui-accordion-li-fix{display:inline}.ui-accordion .ui-accordion-header-active{border-bottom:0 !important}.ui-accordion .ui-accordion-header a{display:block;font-size:1em;padding:.5em .5em .5em .7em}.ui-accordion-icons .ui-accordion-header a{padding-left:2.2em}.ui-accordi"
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/content/themeoverrides?v=2kOY2bP6AxOQUQUYOWhSh8B_XPI",
+      "ct": "text/css; charset=UTF-8",
+      "preview": ".primary-menu>.menu-wrapper>.menu-header:hover,.primary-menu>.menu-wrapper>.menu-item:hover,.menu-wrapper .menu-header button[aria-expanded=true][data-menu-level=\"0\"] .menu-item{background-color:#a4343a}.primary-menu>.menu-wrapper.current-page>.menu-header .menu-item{border-bottom-color:#a4343a;background-color:#262626}#drawer-nav .primary-menu .menu-item,#drawer-nav .primary-menu a:link,#drawer-n"
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/content/cssoverrides?v=SV7zZb8a_OqQCUDcviorxSCtssI",
+      "ct": "text/css; charset=UTF-8",
+      "preview": "._weboptimizer_returns_404_on_empty{background-color:rgba(255,255,255,0)}"
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/bundles/guesthomecoursecatalogscripts?v=5jMVPkmi-NpHoG3LU9NKJaaleC4",
+      "ct": "text/javascript; charset=UTF-8",
+      "preview": "// Copyright 2012-2023 Ellucian Company L.P. and its affiliates.\r\n\r\nvar Ellucian = Ellucian || {};\r\nEllucian.ScreenSizes = Ellucian.ScreenSizes || {};\r\nEllucian.ScreenSizes = Object.freeze({ 'xxsmall': 320, 'xsmall': 420, 'small': 768, 'medium': 992, 'tablets': 1025, 'large': 1200, 'xlarge': 1440, 'xxlarge': 2000 });\r\nvar BaseViewModel = function (mobileScreenWidth) {\r\n\r\n    var self = this;\r\n\r\n  "
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/content/css?v=eBoClRrKJ8J0A90cFHFb1eDi4jE",
+      "ct": "text/css; charset=UTF-8",
+      "preview": "@charset \"UTF-8\";@import url(\"https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic,700,700italic\");html,body,div,span,applet,object,iframe,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,legend,table,caption,tbody,tfoot,thead,tr,th,td,article,aside,canvas,d"
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/bundles/requirejs?v=cSuG28-PwKUMOs5P8ago2Iuj2t4",
+      "ct": "text/javascript; charset=UTF-8",
+      "preview": "/** vim: et:ts=4:sw=4:sts=4\n * @license RequireJS 2.3.6 Copyright jQuery Foundation and other contributors.\n * Released under MIT license, https://github.com/requirejs/requirejs/blob/master/LICENSE\n */\n//Not using strict: uneven strict support in browsers, #392, and causes\n//problems with requirejs.exec()/transpiler plugins that may not be strict.\n/*jslint regexp: true, nomen: true, sloppy: true *"
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/bundles/modernizr?v=WJWkHG5k8MXDZH_gxm5oEvqI-8U",
+      "ct": "text/javascript; charset=UTF-8",
+      "preview": "/*! modernizr 3.2.0 (Custom Build) | MIT *\r\n * http://modernizr.com/download/?-borderradius-boxshadow-canvas-cssgradients-promises !*/\r\n!function(e,n,t){function r(e,n){return typeof e===n}function o(){var e,n,t,o,s,i,a;for(var f in w)if(w.hasOwnProperty(f)){if(e=[],n=w[f],n.name&&(e.push(n.name.toLowerCase()),n.options&&n.options.aliases&&n.options.aliases.length))for(t=0;t<n.options.aliases.leng"
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/bundles/respondjs?v=UJNQO7K6TO09f6kxVfhw49S-57Y",
+      "ct": "text/javascript; charset=UTF-8",
+      "preview": "/*! matchMedia() polyfill - Test a CSS media type/query in JS. Authors & copyright (c) 2012: Scott Jehl, Paul Irish, Nicholas Zakas. Dual MIT/BSD license */\r\n/*! NOTE: If you're already including a window.matchMedia polyfill via Modernizr or otherwise, you don't need this part */\r\nwindow.matchMedia=window.matchMedia||(function(e,f){var c,a=e.documentElement,b=a.firstElementChild||a.firstChild,d=e."
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/bundles/polyfills?v=tkCWdSscTfKyYCCv7KyKIbnFxKE",
+      "ct": "text/javascript; charset=UTF-8",
+      "preview": "// Copyright 2023 Ellucian Company L.P. and its affiliates.\r\n/*!\r\n * @overview es6-promise - a tiny implementation of Promises/A+.\r\n * @copyright Copyright (c) 2014 Yehuda Katz, Tom Dale, Stefan Penner and contributors (Conversion to ES6 API by Jake Archibald)\r\n * @license   Licensed under MIT license\r\n *            See https://raw.githubusercontent.com/stefanpenner/es6-promise/master/LICENSE\r\n * "
+    },
+    {
+      "status": 200,
+      "url": "https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic,700,700italic",
+      "ct": "text/css; charset=utf-8",
+      "preview": "@font-face {\n  font-family: 'Open Sans';\n  font-style: italic;\n  font-weight: 400;\n  font-stretch: normal;\n  src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWVAexQ.ttf) format('truetype');\n}\n@font-face {\n  font-family: 'Open Sans';\n  font-style: italic;\n  font-weight: 600;\n  font-stretch: normal;\n  src: url(https://fonts.gstatic.com/s/opens"
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/bundles/globalscripts?v=6GidzE2jl5i0rA_d-WbN9en4jJg",
+      "ct": "text/javascript; charset=UTF-8",
+      "preview": "/* Copyright 2023 Ellucian Company L.P. and its affiliates. */\r\n// - Modified and minified to use resx JS variables for day-of-week names and abbreviations\r\n\r\nvar Ellucian = Ellucian || {};\r\nEllucian.DaysOfWeek = Ellucian.DaysOfWeek || {};\r\nEllucian.DaysOfWeek.Resources = Ellucian.DaysOfWeek.Resources || {};\r\n\r\n//! moment.js\r\n//! version : 2.5.1\r\n//! authors : Tim Wood, Iskren Chernev, Moment.js c"
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/bundles/jquery?v=FuMHYU9VjS8L6kvAShAdGaO9piA",
+      "ct": "text/javascript; charset=UTF-8",
+      "preview": "/*!\n * jQuery JavaScript Library v3.7.1\n * https://jquery.com/\n *\n * Copyright OpenJS Foundation and other contributors\n * Released under the MIT license\n * https://jquery.org/license\n *\n * Date: 2023-08-28T13:37Z\n */\n( function( global, factory ) {\n\n\t\"use strict\";\n\n\tif ( typeof module === \"object\" && typeof module.exports === \"object\" ) {\n\n\t\t// For CommonJS and CommonJS-like environments where a "
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/Courses/GetCatalogAdvancedSearch",
+      "ct": "application/json; charset=utf-8",
+      "preview": "{\"Subjects\":[{\"Code\":\"ACC\",\"Description\":\"Accounting\",\"ShowInCourseSearch\":true},{\"Code\":\"ADM\",\"Description\":\"Administration\",\"ShowInCourseSearch\":true},{\"Code\":\"AGH\",\"Description\":\"Agriculture\",\"ShowInCourseSearch\":true},{\"Code\":\"AGA\",\"Description\":\"Agriculture - Agronomy\",\"ShowInCourseSearch\":true},{\"Code\":\"AGS\",\"Description\":\"Agriculture - Animal Science\",\"ShowInCourseSearch\":true},{\"Code\":\"AGB"
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/scripts/Components/Spinner/_Spinner.js?v=3.9.0.9",
+      "ct": "text/javascript",
+      "preview": "//Copyright 2016-2020 Ellucian Company L.P. and its affiliates.\r\n// \r\n// Spinner - a \"page loading\" spinner UI element \r\n// Parameters:\r\n// isVisible  (required) - boolean - is the message visible at this time?\r\n// message    (optional) - text - the message to be displayed\r\n//                       - empty string ('') will result in the message being hidden\r\n//                       - Default (und"
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/scripts/Components/ModalSpinner/_ModalSpinner.js?v=3.9.0.9",
+      "ct": "text/javascript",
+      "preview": "// Copyright 2016-2023 Ellucian Company L.P. and its affiliates.\r\n// \r\n// ModalSpinner - a \"data loading\" modal spinner UI element \r\n// Parameters:\r\n// isVisible  (required) - boolean - is the message visible at this time?\r\n// message    (optional) - text - the message to be displayed\r\n//                                Default is SpinnerDefaultMessage in SiteResources.resx\r\n//\r\n// Usage:\r\n//\r\n// <"
+    },
+    {
+      "status": 200,
+      "url": "https://myselfservice.nwicc.edu/Student/scripts/text.js?v=3.9.0.9",
+      "ct": "text/javascript",
+      "preview": "/**\r\n * @license RequireJS text 2.0.7 Copyright (c) 2010-2012, The Dojo Foundation All Rights Reserved.\r\n * Available via the MIT or new BSD license.\r\n * see: http://github.com/requirejs/text for details\r\n */\r\n/*jslint regexp: true */\r\n/*global require, XMLHttpRequest, ActiveXObject,\r\n  define, window, process, Packages,\r\n  java, location, Components, FileUtils */\r\n\r\ndefine(['module'], function (m"
+    }
+  ]
+}

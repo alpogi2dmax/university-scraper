@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://myselfservice.nwicc.edu/Student/Courses/SearchResult",
+    "data": "searchParams=%7B%22startDate%22%3A%22%22%2C%22endDate%22%3A%22%22%2C%22searchResultsView%22%3A%22CatalogListing%22%2C%22days%22%3A%5B%5D%2C%22keywordComponents%22%3A%5B%7B%22synonym%22%3A%22%22%2C%22subject%22%3A%22ACC%22%2C%22courseNumber%22%3A%22%22%2C%22section%22%3A%22%22%2C%22isValid%22%3Atrue%7D%5D%2C%22isValid%22%3Atrue%7D&__IsGuestUser=true&__RequestVerificationToken=%22CfDJ8B0GSlrVWN9Dn-qVRI-h8-1-dxvpDlEGVaVeaT13DAbnHxGz1-vqo94TmiklM5aviQfeCo4tN2bZD4p0elUjyBGixRfsnrZTaunBpIJ-HQfhQ3FIAIGTLshpPQDP5RHxlAUa81XGbuTtDx1mjhGTlBw%22"
+  },
+  {
+    "url": "https://myselfservice.nwicc.edu/Student/Courses/PostSearchCriteria",
+    "data": "{\"keyword\":null,\"terms\":[],\"requirement\":null,\"subrequirement\":null,\"courseIds\":null,\"sectionIds\":null,\"requirementText\":null,\"subrequirementText\":\"\",\"group\":null,\"startTime\":null,\"endTime\":null,\"openSections\":null,\"subjects\":[],\"academicLevels\":[],\"courseLevels\":[],\"synonyms\":[],\"courseTypes\":[],\"topicCodes\":[],\"days\":[],\"locations\":[],\"faculty\":[],\"onlineCategories\":null,\"keywordComponents\":[{\"subject\":\"ACC\",\"courseNumber\":\"\",\"section\":\"\",\"synonym\":\"\"}],\"startDate\":null,\"endDate\":null,\"startsAtTime\":null,\"endsByTime\":null,\"pageNumber\":1,\"sortOn\":\"SectionName\",\"sortDirection\":\"Ascending\",\"subjectsBadge\":[],\"locationsBadge\":[],\"termFiltersBadge\":[],\"daysBadge\":[],\"facultyBadge\":[],\"academicLevelsBadge\":[],\"courseLevelsBadge\":[],\"courseTypesBadge\":[],\"topicCodesBadge\":[],\"onlineCategoriesBadge\":[],\"openSectionsBadge\":\"\",\"openAndWaitlistedSectionsBadge\":\"\",\"subRequirementText\":null,\"quantityPerPage\":30,\"openAndWaitlistedSections\":null,\"searchResultsView\":\"CatalogListing\"}"
+  }
+]
